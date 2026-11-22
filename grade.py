@@ -10,9 +10,8 @@ def to_grade(score):
     else:
         return "F"
 
-
 def average(scores):
-    return sum(scores) / len(scores)
+    return round(sum(scores) / len(scores), 2)
 
 
 if __name__ == "__main__":
