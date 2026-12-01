@@ -21,7 +21,14 @@ def is_pass(score):
 
 
 def average(scores):
-    return round(sum(scores) / len(scores), 2) if scores else 0
+    if not scores:
+        return 0
+
+    for score in scores:
+        if score < 0 or score > 100:
+            raise ValueError("score must be between 0 and 100")
+
+    return round(sum(scores) / len(scores), 2)
 
 
 
