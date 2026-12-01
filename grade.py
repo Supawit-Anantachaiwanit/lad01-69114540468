@@ -15,6 +15,8 @@ def to_grade(score):
 
 
 def is_pass(score):
+    if score < 0 or score > 100:
+        raise ValueError("score must be between 0 and 100")
     return score >= 50
 
 
